@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="efRed" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A0C1B"/>
+      <stop offset="50%" stop-color="#E53945"/>
+      <stop offset="100%" stop-color="#B51224"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0A0A0A"/>
+  <!-- Red swoosh orbit inspired by EFDEA emblem -->
+  <path d="M18 49C10 47 8 36 16 24C24 12 40 7 49 12C54 15 53 21 47 26C50 20 50 16 46 14C39 10 26 15 19 26C12 36 13 44 20 46C24 47 30 46 35 43C29 48 23 50 18 49Z" fill="url(#efRed)"/>
+  <!-- Red 4-point star sparkle -->
+  <path d="M27 16L29.5 25L39 27.5L29.5 30L27 39L24.5 30L15 27.5L24.5 25L27 16Z" fill="#E53945"/>
+  <path d="M27 20L28.4 26.1L34.5 27.5L28.4 28.9L27 35L25.6 28.9L19.5 27.5L25.6 26.1L27 20Z" fill="#F5F5F5" opacity="0.9"/>
+</svg>

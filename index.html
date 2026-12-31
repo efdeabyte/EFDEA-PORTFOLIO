@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0A">
+<title>Fanda Dwi A. | Cybersecurity Researcher</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32x32.png">
+<link rel="shortcut icon" href="assets/logo/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+
+<script src="js/data/certificates.js"></script>
+<script src="js/data/data.js?v=2"></script>
+<script src="js/data/data-en.js?v=2"></script>
+<script src="js/inti/lang.js"></script>
+<script>try{if(!sessionStorage.getItem('pf-sw'))document.documentElement.classList.add('is-loading')}catch(e){document.documentElement.classList.add('is-loading')};setTimeout(function(){document.documentElement.classList.remove('is-loading')},15000)</script>
+<noscript><style>#loader{display:none}html.is-loading,html.is-loading body{overflow:auto}html.is-loading .hero-text>*,html.is-loading nav{opacity:1}</style></noscript>
+
+<script defer id="three-js" src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="window.__threeFailed=true"></script>
+<script defer src="js/lib/qrcode.js"></script>
+<script defer src="js/lib/foto-kartu.js"></script>
+<script defer src="js/inti/script.js?v=3"></script>
+<script defer src="js/visual/efek.js?v=3"></script>
+<script defer src="js/visual/latar.js"></script>
+<script defer src="js/visual/cursor.js"></script>
+<script defer src="js/visual/efek3d.js"></script>
+<script defer src="js/visual/kartu3d.js"></script>
+</head>
+
+<body>
+<div id="loader" role="status" aria-live="polite" aria-label="Memuat portofolio">
+  <div class="ld-wrap">
+    <h2 class="ld-name" id="ld-name"></h2>
+    <p class="ld-sub" id="ld-sub"></p>
+    <div class="ld-track" aria-hidden="true"><i class="ld-fill" id="ld-bar"></i></div>
+    <div class="ld-row"><span id="ld-status"></span><span id="ld-pct">0%</span></div>
+    <button id="ld-skip" type="button"></button>
+  </div>
+</div>
+<script src="js/inti/loader.js"></script>
+
+<div class="bg-glow" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="card3d" aria-label="Interactive 3D ID Card"></canvas>
+
+<div class="efdea-badge" aria-label="EFDEA BYTE Logo"><img src="assets/logo/efdea-byte-logo.png" alt="EFDEA BYTE"></div>
+<nav id="nav" aria-label="Navigasi"></nav>
+
+<main>
+  <!-- 1. HOME -->
+  <section id="home" class="hero">
+    <div class="hero-text" id="hero-text"></div>
+    <div class="hero-card" id="hero-card"></div>
+  </section>
+
+  <!-- 2. ABOUT ME (2 Columns: Text + Sketch/Color Photo) -->
+  <section id="about">
+    <h2 id="about-heading"></h2>
+    <div class="about-grid">
+      <div class="card about-copy" id="about-card"></div>
+      <div class="about-photo-wrap" id="about-photo" role="button" tabindex="0" aria-label="Foto profil Fanda Dwi Aprilianto"></div>
+    </div>
+  </section>
+
+  <!-- 3. EDUCATION -->
+  <section id="education">
+    <h2 id="education-heading"></h2>
+    <div id="edu" style="max-width:860px;margin:0 auto"></div>
+  </section>
+
+  <!-- 4. ACHIEVEMENT -->
+  <section id="achievement">
+    <h2 id="achievement-heading"></h2>
+    <div class="ach-stats" id="ach-stats"></div>
+    <div class="ach-grid" id="ach-grid"></div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section id="contact">
+    <h2 id="contact-heading"></h2>
+    <div class="card contact-minimal" id="contact-box"></div>
+  </section>
+</main>
+
+<!-- 6. FOOTER -->
+<footer id="footer" class="site-footer"></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

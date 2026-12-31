@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0A">
+<title>Sertifikasi Profesional | Fanda Dwi A.</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32x32.png">
+<link rel="shortcut icon" href="assets/logo/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .subpage{max-width:1040px;margin:0 auto;padding:110px 6vw 80px;position:relative;z-index:1}
+  .pro-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+  .pro-card{background:var(--card);border:1px solid rgba(181,18,36,.32);border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .sub-anim{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .sub-anim.in{opacity:1;transform:translateY(0)}
+  @media(prefers-reduced-motion:reduce){.sub-anim{opacity:1;transform:none;transition:none}}
+  .pro-code{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--glow);margin-bottom:6px}
+  .pro-meta{font-size:14px;color:var(--mut);margin-bottom:14px}
+  .pro-preview{width:100%;height:320px;border:1px solid var(--line);border-radius:12px;background:#141416}
+  .pro-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .pro-actions .btn{padding:10px 16px;font-size:14px}
+  .pro-actions .btn.o{margin-left:0}
+  @media(max-width:780px){
+    .subpage{padding:36px 5vw 60px}
+    .pro-grid{grid-template-columns:1fr;gap:16px;margin-top:20px}
+    .pro-card{padding:20px 18px}
+    .pro-card h3{font-size:18px!important;line-height:1.35}
+    .pro-preview{height:240px}
+    .pro-actions .btn{min-height:42px;display:inline-flex;align-items:center;justify-content:center;flex:1}
+    h1.small{font-size:clamp(28px,7.8vw,42px)!important}
+    #back-ach{min-height:42px;display:inline-flex;align-items:center}
+  }
+  body{padding-bottom:0!important}
+</style>
+<script src="js/data/certificates.js"></script>
+<script src="js/data/data.js"></script>
+<script src="js/data/data-en.js"></script>
+<script src="js/inti/lang.js"></script>
+<script defer src="js/visual/cursor.js"></script>
+<script defer src="js/visual/efek3d.js"></script>
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+<main class="subpage">
+  <div style="margin-bottom:28px">
+    <a class="btn o" href="index.html#achievement" id="back-ach">← Kembali ke Prestasi</a>
+  </div>
+  <h1 class="small" style="margin-bottom:10px" id="pro-title">Sertifikasi Profesional</h1>
+  <p id="pro-sub"></p>
+  <div class="pro-grid" id="pro-grid"></div>
+</main>
+<script>
+(() => {
+  const isEn = window.L && L.lang === 'en';
+  const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.title = (isEn ? 'Professional Certifications' : 'Sertifikasi Profesional') + ' | Fanda Dwi A.';
+  document.getElementById('back-ach').textContent = isEn ? '← Back to Achievement' : '← Kembali ke Prestasi';
+  document.getElementById('pro-title').textContent = isEn ? 'Professional Certifications' : 'Sertifikasi Profesional';
+  document.getElementById('pro-sub').textContent = isEn
+    ? 'Professional cybersecurity certifications earned by Fanda Dwi Aprilianto.'
+    : 'Sertifikasi profesional di bidang keamanan siber oleh Fanda Dwi Aprilianto.';
+
+  const list = CONFIG.professionalCertifications || [];
+  document.getElementById('pro-grid').innerHTML = list.map(item => {
+    const url = encodeURI(item.file || '');
+    const meta = [item.issuer, item.date].filter(Boolean).join(' · ');
+    return `
+      <article class="pro-card">
+        <div>
+          <div class="pro-code">${esc(item.code)}</div>
+          <h3 style="font-size:20px;margin-bottom:6px">${esc(item.title)}</h3>
+          ${meta ? `<div class="pro-meta">${esc(meta)}</div>` : ''}
+          ${url ? `<iframe class="pro-preview" src="${esc(url)}#view=FitH" title="${esc(item.title)}" loading="lazy"></iframe>` : ''}
+        </div>
+        ${url ? `
+          <div class="pro-actions">
+            <a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${isEn ? 'Open PDF' : 'Buka PDF'}</a>
+            <a class="btn o" href="${esc(url)}" download>${isEn ? 'Download' : 'Unduh'}</a>
+          </div>` : ''}
+      </article>`;
+  }).join('');
+  document.querySelectorAll('.pro-card,#pro-title,#pro-sub').forEach((el, idx) => {
+    el.classList.add('sub-anim');
+    setTimeout(() => el.classList.add('in'), idx * 90);
+  });
+})();
+</script>
+</body>
+</html>

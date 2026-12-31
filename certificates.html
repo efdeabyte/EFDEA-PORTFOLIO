@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0A">
+<title>Sertifikat &amp; Hall of Fame | Fanda Dwi A.</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32x32.png">
+<link rel="shortcut icon" href="assets/logo/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .subpage{max-width:1120px;margin:0 auto;padding:110px 6vw 80px;position:relative;z-index:1}
+  .sub-nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:32px}
+  .sub-anchors{display:flex;gap:10px;flex-wrap:wrap}
+  .pdf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:20px}
+  .pdf-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;transition:transform .22s,border-color .22s,opacity .5s ease}
+  .sub-anim{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .sub-anim.in{opacity:1;transform:translateY(0)}
+  @media(prefers-reduced-motion:reduce){.sub-anim{opacity:1;transform:none;transition:none}}
+  .pdf-card:hover{transform:translateY(-3px);border-color:var(--glow)}
+  .pdf-name{font-size:16px;font-weight:700;color:var(--tx);word-break:break-word;line-height:1.45}
+  .pdf-meta{font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.5}
+  .pdf-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .pdf-actions .btn{padding:9px 14px;font-size:13px;border-radius:10px}
+  .pdf-actions .btn.o{margin-left:0}
+  .hof-list{display:grid;gap:14px;margin-top:20px}
+  .hof-item{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  .pdf-modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.88);display:none;flex-direction:column;padding:18px}
+  .pdf-modal.open{display:flex}
+  .pdf-modal-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;color:#F5F5F5}
+  .pdf-modal-title{font-size:14px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pdf-frame{flex:1;width:100%;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:#141416}
+  body{padding-bottom:0!important}
+  @media(max-width:768px){
+    .subpage{padding:36px 5vw 60px}
+    .sub-nav{margin-bottom:24px;gap:10px}
+    .sub-nav .btn,.sub-anchors .btn{padding:10px 14px;font-size:13.5px;min-height:42px;display:inline-flex;align-items:center}
+    .pdf-grid{grid-template-columns:1fr;gap:14px}
+    .pdf-card{padding:18px}
+    .pdf-actions .btn{min-height:42px;display:inline-flex;align-items:center;justify-content:center;flex:1}
+    .hof-item{padding:16px 18px;gap:12px}
+    .hof-item h4{font-size:16px!important}
+    .hof-item .btn{min-height:42px;display:inline-flex;align-items:center;width:100%;justify-content:center}
+    h1.small{font-size:clamp(28px,7.8vw,42px)!important}
+    #sec-hall-of-fame h2{font-size:clamp(20px,5.6vw,26px)!important;line-height:1.25}
+  }
+  @media(max-width:480px){
+    .pdf-modal{padding:12px}
+    .pdf-modal-bar{flex-wrap:wrap;gap:8px}
+    .pdf-modal-title{width:100%;font-size:13px}
+    .pdf-modal-bar > div{width:100%;justify-content:space-between}
+  }
+</style>
+<script src="js/data/certificates.js"></script>
+<script src="js/data/data.js"></script>
+<script src="js/data/data-en.js"></script>
+<script src="js/inti/lang.js"></script>
+<script defer src="js/visual/cursor.js"></script>
+<script defer src="js/visual/efek3d.js"></script>
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+<main class="subpage" id="top">
+  <div class="sub-nav">
+    <a class="btn o" href="index.html#achievement" id="back-ach">← Kembali ke Prestasi</a>
+    <div class="sub-anchors">
+      <a class="btn o" href="#sec-certificates" id="anc-cert">Sertifikat</a>
+      <a class="btn o" href="#sec-hall-of-fame">Hall of Fame</a>
+    </div>
+  </div>
+
+  <h1 class="small" style="margin-bottom:12px" id="page-title">Sertifikat &amp; Hall of Fame</h1>
+  <p style="margin-bottom:36px" id="page-sub"></p>
+
+  <section id="sec-certificates" style="min-height:auto;padding:16px 0 56px">
+    <h2 style="text-align:left;font-size:30px;margin-bottom:12px" id="cert-heading">Sertifikat</h2>
+    <div class="pdf-grid" id="pdf-grid"></div>
+  </section>
+
+  <section id="sec-hall-of-fame" style="min-height:auto;padding:16px 0 50px">
+    <h2 style="text-align:left;font-size:28px;margin-bottom:12px">HALL OF FAME &amp; RESPONSIBLE DISCLOSURE RECOGNITION</h2>
+    <div class="hof-list" id="hof-list"></div>
+  </section>
+
+  <div style="margin-top:40px;display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn o" href="index.html#achievement" id="back-ach-2">← Kembali ke Prestasi</a>
+    <a class="btn" href="#top" id="back-top">↑ Kembali ke Atas</a>
+  </div>
+</main>
+
+<div class="pdf-modal" id="pdf-modal" role="dialog" aria-modal="true" aria-label="PDF Viewer">
+  <div class="pdf-modal-bar">
+    <span class="pdf-modal-title" id="pdf-modal-title"></span>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn o" id="pdf-modal-tab" href="#" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:13px;color:#F5F5F5;border-color:rgba(255,255,255,.25)">Buka di Tab Baru</a>
+      <button class="btn" id="pdf-modal-close" type="button" style="padding:8px 14px;font-size:13px">×</button>
+    </div>
+  </div>
+  <iframe class="pdf-frame" id="pdf-frame" title="Certificate PDF Viewer"></iframe>
+</div>
+
+<script>
+(() => {
+  const isEn = window.L && L.lang === 'en';
+  const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.title = (isEn ? 'Certificates & Hall of Fame' : 'Sertifikat & Hall of Fame') + ' | Fanda Dwi A.';
+  document.getElementById('back-ach').textContent = isEn ? '← Back to Achievement' : '← Kembali ke Prestasi';
+  document.getElementById('back-ach-2').textContent = isEn ? '← Back to Achievement' : '← Kembali ke Prestasi';
+  document.getElementById('back-top').textContent = isEn ? '↑ Back to Top' : '↑ Kembali ke Atas';
+  document.getElementById('anc-cert').textContent = isEn ? 'Certificates' : 'Sertifikat';
+  document.getElementById('page-title').textContent = isEn ? 'Certificates & Hall of Fame' : 'Sertifikat & Hall of Fame';
+  document.getElementById('cert-heading').textContent = isEn ? 'Certificates' : 'Sertifikat';
+  document.getElementById('pdf-modal-tab').textContent = isEn ? 'Open in New Tab' : 'Buka di Tab Baru';
+  document.getElementById('page-sub').textContent = isEn
+    ? 'Archive of appreciation certificates (PDF) and Hall of Fame / Responsible Disclosure recognitions.'
+    : 'Arsip sertifikat penghargaan (PDF) serta daftar pengakuan Hall of Fame & Responsible Disclosure.';
+
+  const certs = CONFIG.certificates || [];
+  const grid = document.getElementById('pdf-grid');
+  grid.innerHTML = certs.map((c, i) => {
+    const url = encodeURI(c.file);
+    const meta = [c.issuer, c.year].filter(Boolean).join(' · ');
+    const titleText = c.unidentified
+      ? (isEn ? 'Appreciation Certificate (Unidentified)' : 'Sertifikat Penghargaan (Belum Teridentifikasi)')
+      : c.title;
+    const metaText = c.unidentified
+      ? (isEn ? 'Needs manual inspection · ' + c.filename : 'Perlu pemeriksaan manual · ' + c.filename)
+      : meta;
+    return `
+      <article class="pdf-card">
+        <div>
+          <h4 class="pdf-name">${esc(titleText)}</h4>
+          ${metaText ? `<div class="pdf-meta">${esc(metaText)}</div>` : ''}
+        </div>
+        <div class="pdf-actions">
+          <button class="btn" type="button" data-preview="${i}">${isEn ? 'Open PDF' : 'Buka PDF'}</button>
+          <a class="btn o" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${isEn ? 'New Tab' : 'Tab Baru'}</a>
+        </div>
+      </article>`;
+  }).join('');
+
+  const hof = CONFIG.hallOfFame || [];
+  document.getElementById('hof-list').innerHTML = hof.map(h => `
+    <div class="hof-item">
+      <h4 style="font-size:18px;margin:0;color:var(--tx)">${esc(h.organization)}</h4>
+      <a class="btn o" href="${esc(h.url)}" target="_blank" rel="noopener noreferrer" style="margin-left:0">${isEn ? 'View Recognition' : 'Lihat Pengakuan'}</a>
+    </div>`).join('');
+
+  const modal = document.getElementById('pdf-modal');
+  const frame = document.getElementById('pdf-frame');
+  const mTitle = document.getElementById('pdf-modal-title');
+  const mTab = document.getElementById('pdf-modal-tab');
+  grid.addEventListener('click', e => {
+    const btn = e.target.closest('[data-preview]');
+    if (!btn) return;
+    const c = certs[+btn.dataset.preview];
+    if (!c) return;
+    const url = encodeURI(c.file);
+    mTitle.textContent = c.unidentified ? c.filename : (c.title || c.filename);
+    mTab.href = url;
+    frame.src = url;
+    modal.classList.add('open');
+  });
+  const close = () => { modal.classList.remove('open'); frame.src = ''; };
+  document.getElementById('pdf-modal-close').addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+  document.querySelectorAll('.pdf-card,.hof-item,h1.small,#page-sub').forEach((el, idx) => {
+    el.classList.add('sub-anim');
+    setTimeout(() => el.classList.add('in'), Math.min(idx * 45, 500));
+  });
+})();
+</script>
+</body>
+</html>
