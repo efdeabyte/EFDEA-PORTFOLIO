@@ -38,13 +38,13 @@ const CERTIFICATES_DATA = [
 
 const HALL_OF_FAME_DATA = [
   { organization: "White Hat Etam / TTIS Kukar", url: "https://ttis.kukarkab.go.id/whitehat-etam?page=3" },
-  { organization: "World Health Organization (WHO)", url: "https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame/ethical-hacker-list" },
-  { organization: "TU Delft", url: "https://www.tudelft.nl/hall-of-fame" },
+  { organization: "World Health Organization", url: "https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame/ethical-hacker-list" },
+  { organization: "Delft University of Technology", url: "https://www.tudelft.nl/hall-of-fame" },
   { organization: "Charles University CSIRT", url: "https://csirt.cuni.cz/en/acknowledgements/" },
   { organization: "University of Sheffield", url: "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure" },
   { organization: "GEA", url: "https://www.gea.com/en/about-us/information-security/products/responsible-disclosure-of-security-issues/hall-of-fame/" },
   { organization: "PiySchool", url: "https://piyschool.com/id/hall-of-fame" },
-  { organization: "NASA Bugcrowd Hall of Fame", url: "https://bugcrowd.com/engagements/nasa-vdp/hall_of_fames" },
+  { organization: "National Aeronautics and Space Administration", url: "https://bugcrowd.com/engagements/nasa-vdp/hall_of_fames" },
 ];
 
 const PROFESSIONAL_CERTIFICATIONS_DATA = [
