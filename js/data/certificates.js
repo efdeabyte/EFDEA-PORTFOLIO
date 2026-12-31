@@ -3,8 +3,8 @@
    Edit file ini untuk menambah atau memperbarui data tanpa menyentuh HTML/CSS.
    ===================================================================== */
 const CERTIFICATES_DATA = [
-  { file: "assets/sertifikat/penghargaan/NASA-Letter-of-Recognition-VDP-2025.pdf", title: "Letter of Recognition: Vulnerability Disclosure Policy (VDP)", issuer: "National Aeronautics and Space Administration (NASA)", year: "2025", category: "non-csirt", identificationStatus: "verified" },
-  { file: "assets/sertifikat/penghargaan/Letter-of-Appreciation-Avans-Hogeschool-2026.pdf", title: "Letter of Appreciation: Responsible Disclosure", issuer: "Avans University of Applied Sciences", year: "2026", category: "non-csirt", identificationStatus: "verified" },
+  { file: "assets/sertifikat/penghargaan/NASA-Letter-of-Recognition-VDP-2025.pdf", title: "Vulnerability Disclosure Policy", issuer: "National Aeronautics and Space Administration (NASA)", year: "2025", category: "non-csirt", identificationStatus: "verified" },
+  { file: "assets/sertifikat/penghargaan/Letter-of-Appreciation-Avans-Hogeschool-2026.pdf", title: "Responsible Disclosure", issuer: "Avans University of Applied Sciences", year: "2026", category: "non-csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-CILACAPKAB-CSIRT-2025.pdf", title: "Sertifikat Apresiasi CILACAPKAB-CSIRT", issuer: "Dinas Komunikasi dan Informatika Kabupaten Cilacap", year: "2025", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-PU-CSIRT-2026.pdf", title: "Sertifikat Apresiasi KEMENPU-CSIRT", issuer: "Kementerian Pekerjaan Umum", year: "2026", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/Letter-of-Recognition-University-of-Oslo-2026.pdf", title: "Recognition for Security Vulnerability Disclosures", issuer: "University of Oslo", year: "2026", category: "non-csirt", identificationStatus: "verified" },
