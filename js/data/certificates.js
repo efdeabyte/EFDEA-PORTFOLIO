@@ -32,7 +32,7 @@ const CERTIFICATES_DATA = [
   { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-SAMARINDAKOTA-CSIRT-2025.pdf", title: "Sertifikat Apresiasi SAMARINDAKOTA-CSIRT", issuer: "Dinas Komunikasi dan Informatika Kota Samarinda", year: "2025", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-BANYUMASKAB-CSIRT-2026.pdf", title: "Sertifikat Apresiasi BANYUMASKAB-CSIRT", issuer: "Dinas Komunikasi dan Informatika Kabupaten Banyumas", year: "2026", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-PiySchool-2026.pdf", title: "Certificate of Recognition: Silent Account Takeover", issuer: "PiySchool Security Disclosure Program", year: "2027", category: "non-csirt", identificationStatus: "verified" },
-  { file: "assets/sertifikat/penghargaan/Sertifkat Bug Hunter a.n. Fanda Dwi Aprilianto.pdf", title: "Sertifikat Apresiasi Bug Hunter Kabupaten Bantul", issuer: "Dinas Komunikasi dan Informatika Kabupaten Bantul", year: "2025", category: "gov", identificationStatus: "verified" },
+  { file: "assets/sertifikat/penghargaan/Sertifikat-Apresiasi-BANTULKAB-CSIRT-2025.pdf", title: "Sertifikat Apresiasi Bug Hunter Kabupaten Bantul", issuer: "Dinas Komunikasi dan Informatika Kabupaten Bantul", year: "2025", category: "gov", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/WhatsApp Image 2026-12-17 at 20.03.pdf", title: "Sertifikat Apresiasi NGANJUKKAB-CSIRT", issuer: "Dinas Komunikasi dan Informatika Kabupaten Nganjuk", year: "2025", category: "csirt", identificationStatus: "verified" },
 ];
 
