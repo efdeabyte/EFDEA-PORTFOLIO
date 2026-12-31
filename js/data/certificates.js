@@ -4,7 +4,7 @@
    ===================================================================== */
 const CERTIFICATES_DATA = [
   { file: "assets/sertifikat/penghargaan/NASA-Letter-of-Recognition-VDP-2025.pdf", title: "Letter of Recognition: Vulnerability Disclosure Policy (VDP)", issuer: "National Aeronautics and Space Administration (NASA)", year: "2025", category: "non-csirt", identificationStatus: "verified" },
-  { file: "Letter-of-Appreciation-Avans-Hogeschool-2026.pdf", title: "Letter of Appreciation: Responsible Disclosure", issuer: "Avans University of Applied Sciences", year: "2026", category: "non-csirt", identificationStatus: "verified" },
+  { file: "assets/sertifikat/penghargaan/Letter-of-Appreciation-Avans-Hogeschool-2026.pdf", title: "Letter of Appreciation: Responsible Disclosure", issuer: "Avans University of Applied Sciences", year: "2026", category: "non-csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/1797510565389.pdf", title: "Sertifikat Apresiasi CILACAPKAB-CSIRT", issuer: "Dinas Komunikasi dan Informatika Kabupaten Cilacap", year: "2025", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/1797510584892.pdf", title: "Sertifikat Apresiasi PU-CSIRT", issuer: "Kementerian Pekerjaan Umum (Pusdatin)", year: "2026", category: "csirt", identificationStatus: "verified" },
   { file: "assets/sertifikat/penghargaan/1797510610279.pdf", title: "Recognition for Security Vulnerability Disclosures", issuer: "University of Oslo (UiO-CERT)", year: "2026", category: "non-csirt", identificationStatus: "verified" },
