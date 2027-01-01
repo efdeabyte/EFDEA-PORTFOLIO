@@ -139,8 +139,21 @@ if (CV) {
       <p>${esc(CV.modalText)}</p>
     </div>`;
   document.body.appendChild(cvModal);
+  let cvAvailable = false;
+  if (CV.url && /^https?:$/i.test(location.protocol)) {
+    fetch(CV.url, { method: 'HEAD', cache: 'no-store' })
+      .then(res => {
+        const type = (res.headers.get('content-type') || '').toLowerCase();
+        cvAvailable = res.ok && !type.includes('text/html');
+      })
+      .catch(() => { cvAvailable = false; });
+  }
   const openCv = () => {
     window.playUiTone('action');
+    if (CV.url && cvAvailable) {
+      window.open(CV.url, '_blank', 'noopener,noreferrer');
+      return;
+    }
     cvModal.hidden = false;
     requestAnimationFrame(() => cvModal.classList.add('open'));
     document.getElementById('cv-modal-close')?.focus();
