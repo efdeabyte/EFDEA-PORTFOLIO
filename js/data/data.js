@@ -33,6 +33,7 @@ const CONFIG = {
     buttonSecondary: { label: "Hubungi Saya", target: "#contact" },
     buttonCV: {
       label: "Lihat CV",
+      url: "assets/dokumen/CV-Fanda-Dwi-A.pdf",
       modalTitle: "CV Sedang Disiapkan",
       modalText: "Dokumen CV saya sedang dalam proses penyusunan. Silakan kunjungi kembali nanti.",
     },
